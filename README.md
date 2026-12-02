@@ -15,6 +15,7 @@ Jinja2 + HTMX + Tailwind CSS · Docker Compose · pytest · ruff
 
 Полное описание проекта для отчётов и презентаций (план слайдов, ответы на вопросы защиты): [docs/PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md).
 Скриншоты всех функций сайта с подписями: [docs/screenshots/](docs/screenshots/README.md).
+Инструкция для напарника — от приглашения в репозиторий до работающего сайта: [docs/FOR_DIAS.md](docs/FOR_DIAS.md).
 Для отчёта по курсу — бэклог, спринты, ретроспективы и риски: [docs/PROJECT_MANAGEMENT.md](docs/PROJECT_MANAGEMENT.md).
 Архитектура, схемы компонентов и модель данных — в [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
 запуск на сервере — в [docs/DEPLOY.md](docs/DEPLOY.md).
