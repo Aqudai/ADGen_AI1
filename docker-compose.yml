@@ -12,6 +12,9 @@ services:
     environment:
       # Автоперезагрузка при правке кода (опрос файлов нужен для Docker Desktop на Windows)
       WATCHFILES_FORCE_POLLING: "true"
+      # Доверять заголовкам прокси (X-Forwarded-Proto): при показе через туннель Cloudflare
+      # сайт открыт по https, и ссылки на /static тоже должны быть https (docs/DEMO_ONLINE.md)
+      FORWARDED_ALLOW_IPS: "*"
     ports:
       - "8000:8000"
     volumes:
